@@ -1,0 +1,32 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: white;
+}
+
+footer {
+  position: sticky;
+  bottom: 0;
+  background-color: #f2f2f2;
+  z-index: 999;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 60px; /* so footer doesn't overlap content */
+}

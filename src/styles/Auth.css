@@ -1,0 +1,93 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5, #acb6e5);
+  min-height: 90vh;
+  padding-top: 5px;
+  margin-top: -50px;
+  position: relative;
+}
+
+.form-box {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.form {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+input[type="email"],
+input[type="password"] {
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px;
+  background-color: #f06292;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.divider {
+  text-align: center;
+  margin: 15px 0;
+  color: #999;
+}
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  font-size: 20px;
+}
+
+.social-icons i {
+  cursor: pointer;
+  color: #555;
+}
+
+.form p {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.form p span {
+  color: #f06292;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.forgot {
+  text-align: right;
+  font-size: 13px;
+  margin-top: 5px;
+  color: #555;
+}

@@ -1,0 +1,36 @@
+/* .upload-form {
+  padding: 40px;
+  background: #f0faff;
+}
+
+.upload-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.upload-form input,
+.upload-form select,
+.upload-form button {
+  padding: 10px;
+  font-size: 16px;
+} */
+
+/* styles/Contact.css */
+.contact {
+  padding: 40px;
+  height: 280px;
+  background: #d8f2fe;
+  color: #222; /* Ensure text is visible */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.contact h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}

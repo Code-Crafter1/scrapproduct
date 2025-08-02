@@ -1,0 +1,38 @@
+.upload-form {
+  max-width: 500px;
+  height: 85vh;
+  margin: auto;
+  padding: 30px;
+  background-color: #fff0f6;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+.upload-form h2 {
+  text-align: center;
+  color: #d81b60;
+}
+.upload-form form {
+  display: flex;
+  flex-direction: column;
+}
+.upload-form label {
+  margin-top: 15px;
+  font-weight: bold;
+}
+.upload-form input,
+.upload-form select {
+  padding: 10px;
+  margin-top: 5px;
+}
+.upload-form button {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #d81b60;
+  color: white;
+  border: none;
+  border-radius: 5px;
+}
+.pickup-info {
+  text-align: center;
+  margin-top: 20px;
+}
